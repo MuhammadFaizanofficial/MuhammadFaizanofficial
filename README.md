@@ -20,8 +20,8 @@
 <p>
   <img src="https://skillicons.dev/icons?i=php,html,css,js,laravel,wordpress,react,vscode,git,github" />
 </p>
----
 
+---
 
 ### 📊 GitHub Stats
 ![Stats](https://github-readme-stats.vercel.app/api?username=MuhammadFaizanofficial&show_icons=true&theme=tokyonight)
