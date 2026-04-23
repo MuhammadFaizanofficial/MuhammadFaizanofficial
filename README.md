@@ -1,16 +1,29 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Muhammad Faizan</h1>
+<h3 align="center">Full Stack Developer | WordPress Expert | Problem Solver</h3>
 
-<!--
-**MuhammadFaizanofficial/MuhammadFaizanofficial** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### 🚀 About Me
+- 💻 Full Stack Developer (Laravel, React, Vue, PHP)
+- 🌐 WordPress & WooCommerce Specialist
+- 🎯 Building scalable & user-friendly solutions
+- 📍 Karachi, Pakistan
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Tech Stack
+- Frontend: HTML, CSS, JavaScript, React, Vue
+- Backend: PHP, Laravel
+- CMS: WordPress, WooCommerce
+- Tools: Git, VS Code
+
+---
+
+### 📊 GitHub Stats
+![Stats](https://github-readme-stats.vercel.app/api?username=MuhammadFaizanofficial&show_icons=true&theme=tokyonight)
+
+---
+
+### 🔗 Connect With Me
+- 🌐 https://faizanlabs.com/
+- 💼 LinkedIn
